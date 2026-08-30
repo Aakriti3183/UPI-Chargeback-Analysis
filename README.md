@@ -14,6 +14,6 @@ An analysis project of UPI chargebacks activity across Indian banks using Excel 
 - Microsoft Excel - Data analysis and calculations
 - Power BI - Dashboard and visualization
 
-  ## Dashboard Preview
-  page 1 (https://github.com/Aakriti3183/UPI-Chargeback-Analysis/blob/main/Screenshot%202026-08-30%20202626.png)
-  page 2 ()
+## Dashboard Preview
+page 1 (https://github.com/Aakriti3183/UPI-Chargeback-Analysis/blob/main/Screenshot%202026-08-30%20202626.png)
+page 2 (https://github.com/Aakriti3183/UPI-Chargeback-Analysis/blob/main/Screenshot%202026-08-30%20202701.png)
